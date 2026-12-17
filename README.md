@@ -6,8 +6,10 @@
 
 | 版本 | 下载 | 使用方法 |
 | --- | --- | --- |
-| Windows 1.2.8 | [下载 QingLite.exe](https://github.com/webspider7/QingLite/releases/latest/download/QingLite.exe) | 适用于 Windows 10 1607 及更新版本和 Windows 11（x64）。免安装，放在可写文件夹中，双击运行 |
+| Windows 1.2.9 | [下载 QingLite.exe](https://github.com/webspider7/QingLite/releases/latest/download/QingLite.exe) | 适用于 Windows 10 1607 及更新版本和 Windows 11（x64）。免安装，放在可写文件夹中，双击运行 |
 | 安卓 0.1.4 | [下载 QingLite.apk](https://github.com/webspider7/QingLite/releases/download/android-latest/QingLite.apk) | 适用于 Android 8.0 及以上。安装后打开「轻传截图」，点「扫码连接」 |
+
+Windows 版的收件窗口、图片和文本预览采用圆角边框。界面优先使用电脑上已有的鸿蒙黑体（HarmonyOS Sans SC），缺少时依次尝试 Noto Sans SC、微软雅黑 UI 和系统字体，无需单独安装字体。
 
 ### 电脑快捷键
 
@@ -22,7 +24,7 @@
 
 ### 扫码连接
 
-1. **先把安卓 App 更新到 0.1.4，再把电脑端更新到 1.2.8**。旧版 App 可能无法识别新版二维码。
+1. **先把安卓 App 更新到 0.1.4，再把电脑端更新到 1.2.9**。旧版 App 可能无法识别新版二维码。
 2. 电脑上按 `Ctrl+Alt+F` 打开收件窗口。在手机上打开轻传截图，点「扫码连接」，扫描电脑上的二维码。也可以点电脑上的「复制链接」，把完整链接粘贴到 App 的「手动输入链接」里。
 3. 传输期间保持收件窗口打开。贴边隐藏时仍能传输，关闭后本次链接失效。请勿把二维码或链接发给他人。
 
