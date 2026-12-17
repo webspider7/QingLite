@@ -7,7 +7,7 @@
 | 版本 | 下载 | 使用方法 |
 | --- | --- | --- |
 | Windows 1.2.5 | [下载 QingLite.exe](https://github.com/webspider7/QingLite/releases/latest/download/QingLite.exe) | 适用于 Windows 10 1607 及更新版本和 Windows 11（x64）。免安装，放在可写文件夹中，双击运行 |
-| 安卓 0.1.2 | [下载 QingLite.apk](https://github.com/webspider7/QingLite/releases/download/android-latest/QingLite.apk) | 适用于 Android 8.0 及以上。安装后打开「轻传截图」，点「扫码连接」 |
+| 安卓 0.1.3 | [下载 QingLite.apk](https://github.com/webspider7/QingLite/releases/download/android-latest/QingLite.apk) | 适用于 Android 8.0 及以上。安装后打开「轻传截图」，点「扫码连接」 |
 
 ### 电脑快捷键
 
@@ -39,6 +39,7 @@ Windows 1.2.4 的局域网二维码也支持 App 连接，用系统相机或微�
 
 ### 手机发到电脑
 
+- **从相册发图片**时，长按选中一张或多张，点「分享」或「发送」→「轻传截图」。确认目标电脑和图片数量后点发送，发完会回到相册。首次使用或链接失效时，直接在分享页扫码连接，选好的图片会保留。
 - 在 App 的「发送到电脑」中点「选择文件」，可以一次选中多个文件、图片或视频。发文字时，点「发送文本」，输入或粘贴内容后点「发送」。
 - 电脑默认将文件保存到「下载」中的「轻传截图」文件夹。点「打开收件夹」可查看，在「接收设置」中选「更改收件位置」可换目录。同名文件会自动加编号，已经开始上传的文件会继续保存到原位置。
 - **最近接收**展示收到的文件、图片和文本，最新收到的排在最上面。单击图片或文本可预览，单击其他文件可在资源管理器中定位。较多时可以滚动列表，也可以通过「查看全部」复制或查看之前的记录。
