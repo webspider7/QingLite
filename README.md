@@ -6,7 +6,7 @@
 
 | 版本 | 下载 | 使用方法 |
 | --- | --- | --- |
-| Windows 1.2.7 | [下载 QingLite.exe](https://github.com/webspider7/QingLite/releases/latest/download/QingLite.exe) | 适用于 Windows 10 1607 及更新版本和 Windows 11（x64）。免安装，放在可写文件夹中，双击运行 |
+| Windows 1.2.8 | [下载 QingLite.exe](https://github.com/webspider7/QingLite/releases/latest/download/QingLite.exe) | 适用于 Windows 10 1607 及更新版本和 Windows 11（x64）。免安装，放在可写文件夹中，双击运行 |
 | 安卓 0.1.4 | [下载 QingLite.apk](https://github.com/webspider7/QingLite/releases/download/android-latest/QingLite.apk) | 适用于 Android 8.0 及以上。安装后打开「轻传截图」，点「扫码连接」 |
 
 ### 电脑快捷键
@@ -22,7 +22,7 @@
 
 ### 扫码连接
 
-1. **先把安卓 App 更新到 0.1.4，再把电脑端更新到 1.2.7**。旧版 App 可能无法识别新版二维码。
+1. **先把安卓 App 更新到 0.1.4，再把电脑端更新到 1.2.8**。旧版 App 可能无法识别新版二维码。
 2. 电脑上按 `Ctrl+Alt+F` 打开收件窗口。在手机上打开轻传截图，点「扫码连接」，扫描电脑上的二维码。也可以点电脑上的「复制链接」，把完整链接粘贴到 App 的「手动输入链接」里。
 3. 传输期间保持收件窗口打开。贴边隐藏时仍能传输，关闭后本次链接失效。请勿把二维码或链接发给他人。
 
@@ -83,7 +83,9 @@ App 里的「从电脑接收」会自动刷新，最新收到的内容排在最�
 | 电脑端的「最近接收」 | 本次运行内保留最近 20 条文件和文本记录 |
 | 手机端的「从电脑接收」 | 当前扫码会话保留最近发送的 20 项 |
 
-## 直接复制图片中的文字（Windows 1.2.7）
+## 直接复制图片中的文字
+
+单击「最近接收」里的图片即可预览。窗口四周有一圈灰蓝色细边框，方便在白色页面上看清边界。拖动边缘或四角可调整窗口大小。
 
 打开电脑收到的图片，或按 `Ctrl+Alt+A` 框选截图，鼠标移到文字上变成 I 形后，就可以直接拖选。长截图点「完成」后也能在预览里选字。
 
